@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(240, 240, 240);
+  background-image: url(image/CCphone.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* гиф аватар */
+.ava{
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  margin: 0 auto;
+  border-color: rgb(136, 255, 0);
+
+}
+
+/* заголовок */
+.zag{
+  text-align: center;
+  font-family: 'Cinzel', serif;
+  text-transform: uppercase;
+  padding: 20px;
+  animation: colorChange 2s infinite alternate, rotate 3s linear infinite; /* две анимации */
+}
+
+/* Таблицы с цитатами */
+.contain {
+  display: flex;
+  padding: 20px;
+  justify-content: center;
+}
+.column {
+  flex: 1;
+  margin: 0 10px;
+  padding: 20px;
+  width: 30%;
+
+}
+.content {
+  display: flex;
+  width: 75%;
+  padding: 20px;
+  border-color: #5c3a5c;
+  border-width: 2px;
+  border-style: solid; 
+  margin: 0 auto; 
+  border-radius: 10px;            
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.1); 
+  font-family: Arial, sans-serif;
+  color: #1a7a1f;
+  text-wrap: balance;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* ЗАГОЛОВОК ИНТЕРЕСОВ */
+.info_h {
+  text-align: center;
+  font-family: 'Cinzel', serif;
+  text-transform: uppercase;
+  animation: colorChange 2s infinite alternate; /* анимация цвета */
+  border-bottom: 2px solid; 
+  border-image-slice: 1; 
+  padding-bottom: 20px;          
+  width: fit-content;
+  margin: 20px auto; 
+  border-image-source: linear-gradient(to right, rgb(248, 227, 208), rgb(255, 215, 0));
+  animation: colorChange 2s infinite alternate, rotate 3s linear infinite; /* две анимации */
+}
+
+@keyframes colorChange {
+  0% { color: rgb(102, 51, 153); }
+  50% { color: rgb(220, 20, 60); }
+  100% { color: rgb(48, 25, 52); }
+}
+
+@keyframes rotate {
+  0% { border-image-source: linear-gradient(to right, rgb(248, 227, 208), rgb(255, 215, 0)); }
+  50% { border-image-source: linear-gradient(to left, rgb(248, 227, 208), rgb(255, 215, 0)); }
+  100% { border-image-source: linear-gradient(to right, rgb(248, 227, 208), rgb(255, 215, 0)); }
+}
+
+
+.contain_info {
+    max-width: 1200px; 
+    width: 90%; 
+    margin: 0 auto; 
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #5c3a5c;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(156, 39, 176, 0.3);
+    
+
+}
+
+.info{
+  display: grid;
+  gap: 30px;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+
+.section {
+      background: rgba(40, 20, 40, 0.7);
+    border: 2px solid #7d4e7d;
+    border-radius: 15px;
+    padding: 25px;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s;
+    box-shadow: 0 0 20px rgba(156, 39, 176, 0.3);
+}
+
+.section:hover {
+  transform: translateY(-10px);
+  border-color: #d4af37;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.4);
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #7d4e7d;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.list {
+  list-style: none;
+}
+
+.list li{
+      font-size: 1.2rem;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    font-family: 'Arial', sans-serif;
+    transition: all 0.3s;
+    color: #e0c9b0;
+}
+
+.list li:last-child {
+    border-bottom: none;
+}
+
+.list li:hover {
+    color: #ffd700;
+    transform: translateX(10px);
+    text-shadow: 0 0 10px #9c27b0;
+    cursor: pointer;
+}
+
+
+/* СВЯЗЬ */
+
+
+.contain_soc{
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  gap: 30px; 
+  align-items: center;
+}
+
+.soc {
+    background: rgba(40, 20, 40, 0.7);
+    border: 2px solid #7d4e7d;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s;
+    box-shadow: 0 0 20px rgba(156, 39, 176, 0.3);
+    padding: 10px 20px;
+    gap: 10px;
+
+}
+
+.social_icon{
+ width: 24px;
+ height: 24px;
+}
+
+.social_link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.social-link:hover .social-item {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* footer {
+  background-image: url(image/footer.jpg);
+  
+} */
